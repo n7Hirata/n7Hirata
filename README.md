@@ -13,10 +13,6 @@ Estudande de Sistemas de Informação, atualmente no ultimo semestre na UFGD - U
 - Estágiario em desenvolvimento web
 - Análista de suporte
 
-### **Contribuindo com Open Source**
-
-Este README faz parte do desafio da DIO para aprender a contribuir com projetos Open Source. Estou fazendo meu primeiro Pull Request no repositório [dio-lab-open-source](https://github.com/digitalinnovationone/dio-lab-open-source).
-
 ### **Habilidades**
 
 ![HTML5](https://img.shields.io/badge/HTML-000?style=for-the-badge&logo=html5&logoColor=30A3DC)
